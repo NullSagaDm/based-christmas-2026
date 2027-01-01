@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.run/
+.acme-webroot/
+data/
+.env*
+*.log
+*.db
+*.db-*
+*.sqlite*
+*.pem
+*.key
+*.gpg
+.DS_Store
