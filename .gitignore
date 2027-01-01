@@ -2,7 +2,7 @@ node_modules/
 dist/
 .run/
 .acme-webroot/
-data/
+/data/
 .env*
 *.log
 *.db
